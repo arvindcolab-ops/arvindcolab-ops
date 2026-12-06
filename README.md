@@ -37,7 +37,7 @@ I enjoy taking ideas from research and prototyping through to practical implemen
 
 ## Featured work
 
-A selection of project areas and public repository spaces. Some projects are actively being developed, so descriptions reflect their current stage.
+A selection of project areas and public repository spaces. This showcase is inspired by a mission-control visual language, with content tailored to my own work.
 
 <table>
 <tr><td width="50%"><a href="https://github.com/arvindcolab-ops/DroneLocator"><strong>📡 DroneLocator</strong></a><br />Project space for RF signal analysis, spectrum monitoring and drone-signal research workflows.</td><td width="50%"><a href="https://github.com/arvindcolab-ops/git"><strong>🧪 Git / Experiments</strong></a><br />Repository space for development experiments and learning projects.</td></tr>
