@@ -1,7 +1,7 @@
 ## My technology universe
 
 <p align="center">
-  <img src="assets/technology-universe.jpg" alt="My technology universe" width="100%" />
+  ![My technology universe](https://raw.githubusercontent.com/arvindcolab-ops/arvindcolab-ops/main/assets/technology-universe.jpg)
 </p>
 
 <div align="center">
