@@ -1,12 +1,10 @@
 ## My technology universe
 
 <p align="center">
-  ![My technology universe](https://raw.githubusercontent.com/arvindcolab-ops/arvindcolab-ops/main/assets/technology-universe.jpg)
+  <p align="center"><img src="https://github.com/arvindcolab-ops/arvindcolab-ops/blob/main/assets/technology-universe.jpg?raw=true" alt="My technology universe" width="100%" /></p>
 </p>
 
 <div align="center">
-
-<img src="./assets/hero.svg" alt="Arvind Yadav — Build, explore, innovate" width="100%" />
 
 <img src="./assets/mission-control.svg" alt="Mission control telemetry panel" width="100%" />
 
