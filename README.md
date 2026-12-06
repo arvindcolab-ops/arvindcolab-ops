@@ -1,3 +1,9 @@
+## My technology universe
+
+<p align="center">
+  <img src="assets/technology-universe.jpg" alt="My technology universe" width="100%" />
+</p>
+
 <div align="center">
 
 <img src="./assets/hero.svg" alt="Arvind Yadav — Build, explore, innovate" width="100%" />
